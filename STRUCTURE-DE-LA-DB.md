@@ -1,1 +1,1 @@
-Ici vient le schéma de ta DB
+![](https://files.oaiusercontent.com/file-Y3ViwsCtvj5j7PmMAJs3Ch?se=2025-05-03T10%3A36%3A10Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3DCapture%2520d%25E2%2580%2599e%25CC%2581cran%25202025-05-03%2520a%25CC%2580%252012.30.24.png&sig=p%2BAPTJthyyvqIgRW2tHWuFWLQ0iBxEC8re9z7aWgfzo%3D)
